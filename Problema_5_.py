@@ -2,9 +2,6 @@
 # Problema 5: Matriz de horas trabajadas por un equipo durante la semana
 # Estudiante: Karen Rojas
 
-# Matriz con los nombres y las horas trabajadas
-# por cada persona durante cinco días.
-
 MATRIZ_HORAS = [
     ["Ana", 8, 8, 8, 8, 8],
     ["Carlos", 9, 9, 8, 8, 8],
